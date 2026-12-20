@@ -56,7 +56,7 @@ class HarisAhmed:
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#12585](https://github.com/deepset-ai/haystack/pull/12585) in [deepset-ai/haystack](https://github.com/deepset-ai/haystack)
+1. 💪 Opened PR [#1](https://github.com/TheDeveloperDoctor/OpenGameKit-/pull/1) in [TheDeveloperDoctor/OpenGameKit-](https://github.com/TheDeveloperDoctor/OpenGameKit-)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
